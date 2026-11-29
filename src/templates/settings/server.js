@@ -26,7 +26,20 @@ let html = `<div>
             <div class="settings-param__descr">#{settings_server_link_two_descr}</div>
             <div class="settings-param__status"></div>
         </div>
-    
+		
+<div class="settings-param selector" data-type="input" data-name="torrserver_url_three" placeholder="#{settings_server_placeholder}">
+    <div class="settings-param__name">#{settings_server_link_three}</div>
+    <div class="settings-param__value"></div>
+    <div class="settings-param__descr">#{settings_server_link_three_descr}</div>
+    <div class="settings-param__status"></div>
+</div>
+
+<div class="settings-param selector" data-type="input" data-name="torrserver_url_four" placeholder="#{settings_server_placeholder}">
+    <div class="settings-param__name">#{settings_server_link_four}</div>
+    <div class="settings-param__value"></div>
+    <div class="settings-param__descr">#{settings_server_link_four_descr}</div>
+    <div class="settings-param__status"></div>
+</div>
     
         <div class="settings-param-title"><span>#{settings_server_additionally}</span></div>
 
