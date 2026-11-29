@@ -579,10 +579,14 @@ select('player_torrent',{
     'inner': '#{settings_param_player_inner}',
 },'inner')
 
+
 select('torrserver_use_link',{
     'one': '#{settings_param_link_use_one}',
-    'two': '#{settings_param_link_use_two}'
+    'two': '#{settings_param_link_use_two}',
+    'three': '#{settings_param_link_use_three}',
+    'four': '#{settings_param_link_use_four}'
 },'one')
+
 
 select('torrserver_search_type',{
     'rutor': '#{settings_param_torrserver_search_rutor}',
