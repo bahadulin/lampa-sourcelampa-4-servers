@@ -26,12 +26,20 @@ function url(){
  * Возвращает ip сервера
  * @returns {string}
  */
-function ip(){
-    let one = Storage.get('torrserver_url')
-    let two = Storage.get('torrserver_url_two')
 
-    return Storage.field('torrserver_use_link') == 'two' ? two || one : one || two
+function ip(){
+    let links = {
+        one: Storage.get('torrserver_url'),
+        two: Storage.get('torrserver_url_two'),
+        three: Storage.get('torrserver_url_three'),
+        four: Storage.get('torrserver_url_four')
+    }
+
+    let selected = Storage.field('torrserver_use_link') || 'one'
+
+    return links[selected] || links.one || links.two || links.three || links.four
 }
+
 
 /**
  * Возвращает список торрентов
